@@ -1,0 +1,16 @@
+# 原始未裁切底图与临时抓取素材（约 737 MB，正式成品已压缩在 assets/）
+src/
+
+# 本地部署临时打包目录与 Wrangler 运行缓存
+_dist/
+.wrangler/
+
+# 包含个人 Cloudflare KV Namespace ID 的本地配置（请基于 wrangler.example.toml 复制配置）
+wrangler.toml
+
+# 依赖与系统临时文件
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+src/
+.wrangler/
+_dist/
+build-site.py
+*.py
+__pycache__/
+README.md
+wrangler.toml
+.wranglerignore
+.assetsignore

@@ -1,0 +1,29 @@
+{
+  "name": "suibi-gift-cards",
+  "version": "1.0.0",
+  "private": false,
+  "description": "839-image curated visual gallery, 3D wax-seal interactive greeting card studio, and 5-layout multi-photo album showcase with Cloudflare Pages + KV short links & echo wall.",
+  "license": "MIT",
+  "homepage": "https://suibi-gift-cards.pages.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mo-candy/suibi-gift-cards.git"
+  },
+  "keywords": [
+    "greeting-card",
+    "photo-album",
+    "interactive-card",
+    "cloudflare-pages",
+    "cloudflare-kv",
+    "vanilla-js",
+    "pwa",
+    "qr-code",
+    "webaudio"
+  ],
+  "scripts": {
+    "dev": "npx wrangler pages dev . --port 8788",
+    "preview": "python -m http.server 8788",
+    "build": "python build-site.py",
+    "deploy": "python deploy.py --no-build"
+  }
+}

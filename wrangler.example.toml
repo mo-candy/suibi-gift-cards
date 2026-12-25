@@ -1,0 +1,11 @@
+# 复制本文件为 wrangler.toml，并将 <YOUR_KV_NAMESPACE_ID> 替换为你在 Cloudflare 创建的 KV ID：
+#   npx wrangler kv namespace create SUIBI_CARDS_KV
+# 然后在 Cloudflare Pages 项目设置 -> Functions -> KV namespace bindings 中将 SHARES 绑定到该 KV。
+
+name = "suibi-gift-cards"
+compatibility_date = "2026-12-25"
+pages_build_output_dir = "_dist"
+
+[[kv_namespaces]]
+binding = "SHARES"
+id = "<YOUR_KV_NAMESPACE_ID>"
